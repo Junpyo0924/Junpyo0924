@@ -3,7 +3,7 @@
 I work on financial data: collecting it, checking it, and making it readable.
 
 - **Now:** founder of [Seoul Tape](https://seoultape.com), which turns Korean companies' regulatory filings into verified English summaries for overseas investors.
-- **Studying:** M.S. in Analytics at Georgia Tech, from January 2027.
+- **Studying:** M.S. in Analytics at Georgia Tech
 - **Background:** B.S. in Energy Business and Finance from Penn State, minors in Economics and Earth and Sustainability.
 
 #### Featured project
